@@ -1,0 +1,10 @@
+{
+  "dependencies": {
+    "@knolo/box": "0.1.2",
+    "@knolo/cli": "6.2.11",
+    "@knolo/mcp": "0.2.4"
+  },
+  "name": "knolo-csv-lab",
+  "private": true,
+  "license": "Apache-2.0"
+}
